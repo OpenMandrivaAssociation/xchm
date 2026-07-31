@@ -1,5 +1,5 @@
 Name:		xchm
-Version:	1.38
+Version:	1.39
 Release:	1
 Summary:	CHM viewer for UNIX
 License:	GPLv2+
