@@ -1,6 +1,6 @@
 Name:		xchm
 Version:	1.39
-Release:	1
+Release:	2
 Summary:	CHM viewer for UNIX
 License:	GPLv2+
 Group:		Publishing
@@ -12,7 +12,7 @@ BuildRequires:	libtool-base
 BuildRequires:	make
 BuildRequires:	zstd
 BuildRequires:	chmlib-devel
-BuildRequires:	libwxgtk3.2-devel
+BuildRequires:	libwxgtk3.4-devel
 
 %description
 xCHM - the CHM viewer for UNIX
@@ -21,7 +21,7 @@ xCHM - the CHM viewer for UNIX
 %autosetup -p1
 
 %conf
-%configure --with-wx-config=%{_bindir}/wx-config-3.2
+%configure --with-wx-config=%{_bindir}/wx-config-3.4
 
 %build
 %make_build
